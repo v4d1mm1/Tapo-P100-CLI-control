@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-#You can make this file executable and add variable $PATH typing in CLI commands "chmod +х p100.py" and "PATH=$PATH:. or edit /etc/environment"
+#You can make this file executable and add variable $PATH typing in CLI commands "chmod +x p100.py" and "PATH=$PATH:. or edit /etc/environment"
 
 from PyP100 import PyP100
 import sys
